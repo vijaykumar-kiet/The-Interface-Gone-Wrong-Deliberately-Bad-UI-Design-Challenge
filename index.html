@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UX उलटबाज़ी – Shopping Never Ends</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="back" class="ghost" type="button">← Back</button>
+  <a class="brand" href="#home">UX <span>उलटबाज़ी</span><small>Shopping Never Ends</small></a>
+  <button id="bell" type="button" aria-label="Notifications (actually your cart)">🔔<b id="badge">0</b></button>
+</header>
+<main id="app"></main>
+<div id="toast" role="status"></div>
+<div id="modal" hidden><div class="box" role="dialog" aria-modal="true"></div></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
